@@ -28,7 +28,8 @@
 
 > **La consommation d'énergie baisse-t-elle partout au même rythme ?**
 
-![En-tête et KPI](screenshots/header-kpi.png)
+<img width="1852" height="844" alt="header-kpi" src="https://github.com/user-attachments/assets/7c370e57-e1de-49b0-aa3e-e19cc5146a71" />
+
 
 ### Origine des données
 
@@ -50,7 +51,8 @@ La barre latérale permet de :
 
 #### Graphique 1 – Évolution de la consommation d'électricité et de gaz
 
-![Courbes évolution électricité et gaz](screenshots/courbes.png)
+<img width="1844" height="851" alt="courbes" src="https://github.com/user-attachments/assets/cf2c3f13-2ecb-4e43-8ba1-e7e53d6859e2" />
+
 
 **Type de graphique :** deux courbes séparées (une par énergie), axe vertical partant de 0.
 
@@ -67,7 +69,8 @@ La barre latérale permet de :
 
 #### Graphique 2 – Consommation d'électricité par région
 
-![Classement et répartition par secteur](screenshots/classement-secteur.png)
+<img width="1501" height="777" alt="classement-secteur" src="https://github.com/user-attachments/assets/ba4be70a-abfb-49ca-b94f-053b4f4e5748" />
+
 
 **Type de graphique :** barres horizontales triées par valeur décroissante, axe partant de 0.
 
@@ -101,7 +104,8 @@ La barre latérale permet de :
 
 #### Graphique 4 – Variation de la consommation d'électricité par région
 
-![Variation par région](screenshots/variation.png)
+<img width="1414" height="762" alt="variation" src="https://github.com/user-attachments/assets/7b4b0ccc-0fb6-42a8-8308-5be00474eb52" />
+
 
 **Type de graphique :** barres horizontales divergentes, ligne de référence à zéro, axe fixé à 100 % minimum.
 
