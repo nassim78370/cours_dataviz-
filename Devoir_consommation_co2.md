@@ -121,23 +121,6 @@ Il n'existe donc pas de classement unique : « le plus gros émetteur » est la 
 
 ---
 
-## Limites de l'analyse
-
-1. **Territoire ou consommation.** Les graphiques attribuent les émissions au pays producteur. En 2024, dernière année largement disponible pour la consommation :
-
-   | | Territorial (Gt) | Consommation (Gt) |
-   |---|---|---|
-   | Chine | 12,4 | 10,9 |
-   | États-Unis | 4,9 | 5,4 |
-   | UE-27 | 2,4 | 3,3 |
-   | Inde | 3,2 | 2,7 |
-   | France | 0,26 | 0,40 |
-
-2. **Usage des sols.** En l'incluant (`co2_including_luc`), le Brésil passe de 0,5 à 1,9 Gt et entre dans les cinq premiers, et l'Indonésie passe de 0,8 à 1,3 Gt.
-3. **Transport international.** L'aviation et le maritime internationaux (environ 1,2 Gt) ne sont attribués à aucun pays.
-4. **Incertitude (règle 6).** Ces chiffres sont des estimations et les graphiques ne représentent pas leur incertitude, faute de colonne correspondante dans le fichier. De petits écarts entre pays ne doivent pas être surinterprétés.
-5. **Périmètre.** Le CO₂ n'est qu'une partie des gaz à effet de serre (le méthane et le protoxyde d'azote sont exclus ici).
-
 ## Conclusion
 
 La Chine, les États-Unis et l'Inde sont les plus gros émetteurs annuels. Mais la hiérarchie des « responsables » dépend de la question posée : **où émet-on le plus aujourd'hui** (volume), **quel est le niveau d'émissions rapporté à la population** (par habitant), ou **qui a le plus contribué au stock accumulé** (cumul). Un graphique honnête annonce la question à laquelle il répond.
