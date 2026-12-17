@@ -142,11 +142,3 @@ Il n'existe donc pas de classement unique : « le plus gros émetteur » est la 
 
 La Chine, les États-Unis et l'Inde sont les plus gros émetteurs annuels. Mais la hiérarchie des « responsables » dépend de la question posée : **où émet-on le plus aujourd'hui** (volume), **quel est le niveau d'émissions rapporté à la population** (par habitant), ou **qui a le plus contribué au stock accumulé** (cumul). Un graphique honnête annonce la question à laquelle il répond.
 
-
-
-## Fichiers
-
-- `analyse.py` : génère les six figures
-- `owid-co2-data.csv` : données Our World in Data
-- `requirements.txt` : dépendances (pandas, matplotlib)
-- `images/` : figures affichées dans ce README
