@@ -38,9 +38,11 @@ Fichier `owid-co2-data.csv` d'[Our World in Data](https://github.com/owid/co2-da
 
 ### Graphiques 1 et 2 – Les mêmes données, deux « coupables » différents (premiers classements)
 
-![Top 10 des émissions totales](images/01_top10_total.png)
+<img width="1770" height="1133" alt="01_top10_total" src="https://github.com/user-attachments/assets/4bec0447-eb00-4b9f-8f3d-4a0db910e01b" />
 
-![Top 10 des émissions par habitant](images/02_top10_habitant.png)
+
+<img width="1770" height="1133" alt="02_top10_habitant" src="https://github.com/user-attachments/assets/786ba6b3-fc2b-4b27-937e-78d00b561992" />
+
 
 **Lecture du graphique 1 :** la Chine (12,4 Gt) écrase tout le monde, devant les États-Unis (5,0 Gt) et l'Inde (3,2 Gt). Conclusion tentante : « le problème, c'est la Chine et l'Inde ».
 
@@ -56,7 +58,8 @@ Fichier `owid-co2-data.csv` d'[Our World in Data](https://github.com/owid/co2-da
 
 ### Graphique 3 – L'effet de la période
 
-![Année 2025 contre cumul historique](images/03_annee_et_cumul.png)
+<img width="1940" height="818" alt="03_annee_et_cumul" src="https://github.com/user-attachments/assets/4e6d0cb7-d11b-4426-a93b-1b4324161f2f" />
+
 
 **Analyse :** sur la seule année 2025, la Chine pèse 31,8 % des émissions, contre 12,9 % pour les États-Unis. En cumul depuis 1750, l'ordre s'inverse : 23,3 % pour les États-Unis, 16,1 % pour l'UE-27, 15,8 % pour la Chine. L'Inde ne représente que 3,7 %. Le CO₂ persistant très longtemps dans l'atmosphère, le cumul est pertinent pour discuter de la responsabilité dans le réchauffement.
 
@@ -74,7 +77,8 @@ Choisir 2005, proche du maximum américain sur la période, met en valeur la bai
 
 ### Graphique 4 – L'effet de l'échelle
 
-![Échelle linéaire et logarithmique](images/04_echelles.png)
+<img width="2280" height="958" alt="04_echelles" src="https://github.com/user-attachments/assets/c0156d8b-71d4-45de-a712-b6677f05e230" />
+
 
 **Analyse :** les deux panneaux montrent les mêmes séries pour la Chine, les États-Unis, l'UE-27 et l'Inde.
 - L'échelle **linéaire** compare les volumes : l'envolée chinoise après 2000 domine, la croissance ancienne de l'Inde paraît faible.
@@ -86,7 +90,8 @@ Choisir 2005, proche du maximum américain sur la période, met en valeur la bai
 
 ### Graphique 5 – Version améliorée de la comparaison
 
-![Trois indicateurs côte à côte](images/05_trois_classements.png)
+<img width="2620" height="1133" alt="05_trois_classements" src="https://github.com/user-attachments/assets/8e0fc2c2-851f-4c16-b21e-29564aa6c587" />
+
 
 **Type de graphique :** trois classements numérotés, chacun trié selon son propre indicateur, avec une couleur fixe par pays. Le classement par habitant retient les pays de plus de 10 millions d'habitants.
 
@@ -105,7 +110,8 @@ Il n'existe donc pas de classement unique : « le plus gros émetteur » est la 
 
 ### Graphique 6 – Version améliorée de l'évolution
 
-![Évolution 1990-2025](images/06_evolution.png)
+<img width="2280" height="958" alt="06_evolution" src="https://github.com/user-attachments/assets/b40e05d0-eef6-4de6-a685-0b1134cd4797" />
+
 
 **Type de graphique :** deux graphiques en courbes, axes linéaires partant de 0, total et par habitant séparés.
 
@@ -136,12 +142,7 @@ Il n'existe donc pas de classement unique : « le plus gros émetteur » est la 
 
 La Chine, les États-Unis et l'Inde sont les plus gros émetteurs annuels. Mais la hiérarchie des « responsables » dépend de la question posée : **où émet-on le plus aujourd'hui** (volume), **quel est le niveau d'émissions rapporté à la population** (par habitant), ou **qui a le plus contribué au stock accumulé** (cumul). Un graphique honnête annonce la question à laquelle il répond.
 
-## Lancer le projet
 
-```bash
-pip install -r requirements.txt
-python analyse.py
-```
 
 ## Fichiers
 
