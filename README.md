@@ -44,9 +44,9 @@ Fichier `owid-co2-data.csv` d'[Our World in Data](https://github.com/owid/co2-da
 <img width="1770" height="1133" alt="02_top10_habitant" src="https://github.com/user-attachments/assets/786ba6b3-fc2b-4b27-937e-78d00b561992" />
 
 
-**Lecture du graphique 1 :** la Chine (12,4 Gt) écrase tout le monde, devant les États-Unis (5,0 Gt) et l'Inde (3,2 Gt). Conclusion tentante : « le problème, c'est la Chine et l'Inde ».
+**Lecture du graphique 1 :** la Chine (12,4 Gt) écrase tout le monde, devant les États-Unis (5,0 Gt) et l'Inde (3,2 Gt). Conclusion tentante : « le problème, c'est les pays avec une forte population ».
 
-**Lecture du graphique 2 :** le Qatar (31 t par personne), Brunei et Bahreïn arrivent en tête. La Chine et l'Inde disparaissent. Conclusion tentante : « le problème, ce sont les pays du Golfe ».
+**Lecture du graphique 2 :** le Qatar (31 t par personne), Brunei et Bahreïn arrivent en tête. La Chine et l'Inde disparaissent. Conclusion tentante : « le problème, ce sont les pays riches du Golfe ».
 
 **Risques de mauvaise interprétation :**
 - Le total dépend fortement de la population : l'Inde est 3ᵉ en volume avec seulement 2,2 t par habitant.
